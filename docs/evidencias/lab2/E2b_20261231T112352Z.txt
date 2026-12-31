@@ -1,0 +1,6 @@
+== EVIDENCIA E2b · alumno=E003 · repo=m18u31/reservasalud · rama=main · commit=79ef2a7 · hora=2026-12-31T11:23:52Z
+== QUÉ DEMUESTRA: Ruleset activo en el repositorio
+== ORDEN: gh api repos/{owner}/{repo}/rulesets
+
+[{"id":30971406,"name":"main protegida","target":"branch","source_type":"Repository","source":"m18u31/reservasalud","enforcement":"active","node_id":"RRS_lACqUmVwb3NpdG9yec5aj6Z3zgHYlg4","_links":{"self":{"href":"https://api.github.com/repos/m18u31/reservasalud/rulesets/30971406"},"html":{"href":"https://github.com/m18u31/reservasalud/rules/30971406"}},"created_at":"2026-12-31T12:14:18.101+01:00","updated_at":"2026-12-31T12:14:18.146+01:00"}]
+== CÓDIGO DE SALIDA: 0
