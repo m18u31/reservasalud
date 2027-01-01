@@ -1,4 +1,4 @@
-# Plan de ACS · ReservaSalud · v0.0 (plantilla)
+# Plan de ACS · ReservaSalud · v0.1
 
 <!--
 Estructura de las diapositivas 3.8.3 (contenido mínimo de cada sección) y 3.8.4
@@ -59,6 +59,8 @@ citas-api es un módulo de software programado en python para la gestión de res
 | RC-3 | Mantenibilidad · Analizabilidad | Ninguna función nueva o modificada supera V(G) = 10 | Ruff C901 en G0/G1 y SonarQube en G2 |
 | RC-4 | Mantenibilidad · Testabilidad | Cobertura de líneas del código nuevo ≥ 80 % en main | SonarQube Cloud en G2 (cuando el pipeline ejecute las pruebas) |
 | RC-5 | Eficiencia de desempeño · Comportamiento temporal | El 95 % de las solicitudes de reserva de cita deberían tener un tiempo de respuesta inferior a 500 ms | Prometheus y Grafana. Percentil 95 (p95) < 500 ms (Lab 5) |
+| RC-6 | Interacción · Protección frente a errores de usuario | 100% de respuestas 4xx/5xx con JSON y mensaje | Sin trazas ni SQL
+| RC-7 | Fiabilidad · Disponibilidad | SLO de Reservar cita se medirá en lab 5 | |
 
 ## 2. Marco normativo  ·  Lab 2
 <!-- RGPD (datos de salud), CRA o NIS2 (y por qué), ENS si aplica, AI Act para la IA de huecos. -->
